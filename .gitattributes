@@ -1,0 +1,5 @@
+# 所有文本文件在入库时统一转为 LF
+* text=auto
+
+# JSON 文件明确用 LF
+*.json text eol=lf
